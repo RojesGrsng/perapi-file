@@ -8,7 +8,7 @@ KATEGORI = {
     "Dokumen": {".pdf", ".docx", ".doc", ".txt", ".pptx"},
     "Data": {".xlsx", ".xls", ".csv", ".json"},
     "Video": {".mp4", ".mov", ".mkv"},
-    "Audio": {".mp3", ".wav"},
+    "Audio": {".mp3", ".wav", ".m4a"},v"},
     "Arsip": {".zip", ".rar", ".7z"},
 }
 RIWAYAT = ".riwayat_perapi.json"
